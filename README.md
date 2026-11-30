@@ -1,5 +1,9 @@
 # The Monday Excuse Line
 
+[![make.fun · u-kiencx-the-monday-excuse-line-14aa6357](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-monday-excuse-line-14aa6357)
+[![rank](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357/aeribase-byte/monday-excuse-line/rank.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-monday-excuse-line-14aa6357)
+[![reward](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357/aeribase-byte/monday-excuse-line/reward.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-monday-excuse-line-14aa6357)
+
 Entry for the make.fun bounty `u-kiencx-the-monday-excuse-line-14aa6357`
 by @aeribyte.
 
@@ -21,3 +25,11 @@ the Monday feeling is the punchline, not the setup.
 - `node main.ts` writes the line to `/output/entry.txt` (96 chars, gate 1–160).
 - Verified: valid UTF-8, non-blank, within the gate. Kit check passes except
   the transcript gate, which is checked at submission.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+[View the bounty on make.fun](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357)
